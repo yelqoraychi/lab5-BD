@@ -10,6 +10,20 @@ L'utilisation de GROUP BY pour regrouper les lignes selon les valeurs des colomn
 <img width="567" height="307" alt="GROUP BY" src="https://github.com/user-attachments/assets/2785dbd8-cc64-455c-ae6a-74e320354924" /><br>
 Utilisation de HAVING pour faire une condition aprés regroupement tant que WHERE avant :<br>
 <img width="476" height="476" alt="having" src="https://github.com/user-attachments/assets/9b613bff-309d-4730-8fc9-aab86b80ca5c" /><br>
+Dans cette partie, on combine les fonctions d'aggrégations avec les jointures:<br>
+<img width="518" height="481" alt="join" src="https://github.com/user-attachments/assets/8acf7ddf-e128-4050-910d-dd8d60402acc" /><br>
+On peut utiliser les sous-requétes avec une fonction d'aggrégation:
+<img width="481" height="468" alt="S-RE" src="https://github.com/user-attachments/assets/b61191d5-4394-4d22-82cb-e5803dbf5ee0" /><br>
+Cerataines fonctions d'aggrégations avancée comme COUNT(DISTINCT) pour compter tous les valeurs différents dans une colomne,min et max,SUM et AVG avec conditions (via CASE) ...<br>
+<img width="542" height="458" alt="adva-fonc" src="https://github.com/user-attachments/assets/8d419fdc-051b-4365-98a6-29745787b703" /><br>
+Les exercices:<br>
+<img width="959" height="260" alt="ex1" src="https://github.com/user-attachments/assets/0cf0e9dc-8ddf-41a0-952e-51534d994575" /><br>
+<img width="938" height="308" alt="ex1 p2" src="https://github.com/user-attachments/assets/64ddb952-c264-42d2-959f-35db20ddde51" /><br>
+Gestion des valeurs nulls dans les fonctions d'aggregations :<br>
+<img width="514" height="198" alt="null" src="https://github.com/user-attachments/assets/b53d8034-919b-4224-b8b7-bc080f5a1f25" />
+
+
+
 
 
 
